@@ -4,141 +4,84 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>费辰阳的学习实验室</title>
-  <meta name="description" content="费辰阳从大学新生开始，记录从零学习计算机并四年后成为极客的过程。">
+  <meta name="description" content="费辰阳练习 vibe coding 的个人博客首页。">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="回到顶部">
+    <a class="brand" href="index.html" aria-label="回到首页">
       <span class="brand-mark">FCY</span>
       <span>学习实验室</span>
     </a>
     <nav class="nav" aria-label="主导航">
-      <a href="#about">简介</a>
-      <a href="#post">日志</a>
-      <a href="#roadmap">路线</a>
-      <a href="#status">进度</a>
+      <a class="active" href="index.html">首页</a>
+      <a href="about.html">简介</a>
+      <a href="posts/first-blog.html">日志</a>
+      <a href="roadmap.html">路线</a>
+      <a href="status.html">进度</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
+  <main>
+    <section class="hero home-hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Personal Learning Lab</p>
         <h1 id="hero-title">费辰阳的学习实验室</h1>
-        <p class="hero-text">从大学第一年开始，记录我如何用 vibe coding 把想法变成项目。HTML、CSS、GitHub 和部署是这个博客用到的工具链，不是终点。</p>
+        <p class="hero-text">我正在练习 vibe coding：把想法讲清楚，借助 AI 写代码、看懂代码，并把项目真正发布出去。</p>
         <div class="hero-actions">
-          <a class="button primary" href="#post">阅读第一篇日志</a>
-          <a class="button secondary" href="https://github.com/CaseyCasey0nkd77c-gif/fcy-blog">查看 GitHub 仓库</a>
+          <a class="button primary" href="posts/first-blog.html">阅读第一篇日志</a>
+          <a class="button secondary" href="roadmap.html">查看成长路线</a>
         </div>
       </div>
 
-      <aside class="dashboard" aria-label="学习仪表盘">
+      <aside class="dashboard" aria-label="网站导览">
         <div class="dashboard-header">
           <div>
             <p>当前项目</p>
             <strong>FCY Blog</strong>
           </div>
-          <span class="status-pill">Build 001</span>
+          <span class="status-pill">Online</span>
         </div>
         <div class="focus-card">
-          <span>今日目标</span>
-          <strong>用 vibe coding 完成第一个公开项目</strong>
-          <p>先完成“想法 -> 页面 -> GitHub -> 公开访问”的闭环。</p>
-        </div>
-        <div class="skill-grid" aria-label="学习模块">
-          <div><span>工具</span><strong>HTML</strong></div>
-          <div><span>工具</span><strong>CSS</strong></div>
-          <div><span>平台</span><strong>GitHub</strong></div>
-          <div><span>发布</span><strong>Pages</strong></div>
+          <span>下一步建议</span>
+          <strong>先读第一篇日志，再看 vibe coding 路线</strong>
+          <p>首页只做入口，具体内容拆到独立页面，读起来更轻。</p>
         </div>
       </aside>
     </section>
 
-    <section id="about" class="section about-section" aria-labelledby="about-title">
-      <div>
-        <p class="section-label">Profile</p>
-        <h2 id="about-title">关于我</h2>
-      </div>
-      <div class="text-panel">
-        <p>我是费辰阳，一名刚进入大学的学生。现在的我还处在计算机学习的起点，但我希望用四年时间持续练习 vibe coding：用 AI 辅助思考、写代码、调试、发布项目，慢慢成为一个真正能解决问题的人。</p>
-        <ul class="tags" aria-label="兴趣列表">
-          <li>游戏</li>
-          <li>AI</li>
-          <li>运动</li>
-          <li>音乐</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="post" class="section post-section" aria-labelledby="post-title">
-      <div class="section-heading">
-        <p class="section-label">First Log</p>
-        <h2 id="post-title">我的第一个博客：从 0 开始</h2>
-      </div>
-      <article class="article-panel">
-        <p>我决定从一个博客开始学习计算机。现在的我还不会 Python，也还不熟悉 GitHub，但我想先完成一个真正能打开、能发布、能被别人访问的小项目。</p>
-        <p>这个博客会记录我如何练习 vibe coding：提出想法、让 AI 帮我拆解、看懂生成的代码、自己做判断，再把项目发布出去。HTML、CSS、Git 和 GitHub 是这次项目用到的工具。</p>
-        <p>下一步，我会把代码放到 GitHub，并用 GitHub Pages 发布这个网站，让这个练习真正上线。</p>
-      </article>
-    </section>
-
-    <section id="roadmap" class="section" aria-labelledby="roadmap-title">
+    <section class="section" aria-labelledby="nav-title">
       <div class="section-heading wide">
-        <p class="section-label">Roadmap</p>
-        <h2 id="roadmap-title">vibe coding 成长路线</h2>
+        <p class="section-label">Start Here</p>
+        <h2 id="nav-title">你可以从这里开始</h2>
       </div>
-      <ol class="roadmap">
-        <li>
+      <div class="page-grid">
+        <a class="page-card" href="about.html">
           <span>01</span>
-          <strong>表达想法</strong>
-          <p>把模糊需求说清楚，让 AI 能理解我要做什么。</p>
-        </li>
-        <li>
+          <strong>关于我</strong>
+          <p>了解费辰阳是谁，以及为什么要练习 vibe coding。</p>
+        </a>
+        <a class="page-card" href="posts/first-blog.html">
           <span>02</span>
-          <strong>判断代码</strong>
-          <p>不盲信 AI，能看懂结构、发现问题、提出修改。</p>
-        </li>
-        <li>
+          <strong>第一篇日志</strong>
+          <p>记录第一个博客从 0 开始，到发布上线的过程。</p>
+        </a>
+        <a class="page-card" href="roadmap.html">
           <span>03</span>
-          <strong>发布项目</strong>
-          <p>用 GitHub 和 GitHub Pages 把作品放到互联网上。</p>
-        </li>
-        <li>
+          <strong>成长路线</strong>
+          <p>把 vibe coding 拆成表达、判断、发布和迭代。</p>
+        </a>
+        <a class="page-card" href="status.html">
           <span>04</span>
-          <strong>持续迭代</strong>
-          <p>不断做小项目，积累自己的判断力和工程直觉。</p>
-        </li>
-      </ol>
-    </section>
-
-    <section id="status" class="section status-section" aria-labelledby="status-title">
-      <div>
-        <p class="section-label">Status</p>
-        <h2 id="status-title">第一版进度</h2>
-      </div>
-      <div class="status-list">
-        <div class="status-item">
-          <span>完成</span>
-          <strong>本地网页</strong>
-          <p>双击 `index.html` 可以打开。</p>
-        </div>
-        <div class="status-item">
-          <span>完成</span>
-          <strong>Git 提交</strong>
-          <p>本地仓库已经记录第一版代码。</p>
-        </div>
-        <div class="status-item">
-          <span>下一步</span>
-          <strong>GitHub Pages</strong>
-          <p>创建远程仓库并发布公开网址。</p>
-        </div>
+          <strong>项目进度</strong>
+          <p>查看本地博客、GitHub 仓库和 GitHub Pages 状态。</p>
+        </a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>© <span id="year">2026</span> 费辰阳 · Last updated <time id="last-updated" datetime="2026-05-24">2026-05-24</time></p>
+    <p>© <span id="year">2026</span> 费辰阳 · Last updated <time id="last-updated" datetime="2026-05-25">2026-05-25</time></p>
   </footer>
 
   <script src="script.js"></script>
