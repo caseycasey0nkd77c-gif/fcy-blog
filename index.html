@@ -3,78 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>费辰阳的学习实验室</title>
-  <meta name="description" content="费辰阳练习 vibe coding 的个人博客首页。">
+  <title>费辰阳的学习操作台</title>
+  <meta name="description" content="费辰阳练习 vibe coding 的学习操作台。">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="回到首页">
       <span class="brand-mark">FCY</span>
-      <span>学习实验室</span>
+      <span>学习操作台</span>
     </a>
     <nav class="nav" aria-label="主导航">
       <a class="active" href="index.html">首页</a>
-      <a href="about.html">简介</a>
-      <a href="posts/first-blog.html">日志</a>
+      <a href="logs.html">日志</a>
+      <a href="projects.html">项目</a>
       <a href="roadmap.html">路线</a>
       <a href="status.html">进度</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero home-hero" aria-labelledby="hero-title">
+    <section class="hero dashboard-hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow">Personal Learning Lab</p>
-        <h1 id="hero-title">费辰阳的学习实验室</h1>
-        <p class="hero-text">我正在练习 vibe coding：把想法讲清楚，借助 AI 写代码、看懂代码，并把项目真正发布出去。</p>
+        <p class="eyebrow">Learning Dashboard</p>
+        <h1 id="hero-title">vibe coding 操作台</h1>
+        <p class="hero-text">这里记录我的目标、项目、日志、路线和下一步行动，让学习不只是介绍自己。</p>
         <div class="hero-actions">
-          <a class="button primary" href="posts/first-blog.html">阅读第一篇日志</a>
-          <a class="button secondary" href="roadmap.html">查看成长路线</a>
+          <a class="button primary" href="logs.html">查看学习日志</a>
+          <a class="button secondary" href="projects.html">查看项目列表</a>
         </div>
       </div>
 
-      <aside class="dashboard" aria-label="网站导览">
+      <aside class="dashboard" aria-label="当前学习状态">
         <div class="dashboard-header">
           <div>
-            <p>当前项目</p>
-            <strong>FCY Blog</strong>
+            <p>当前目标</p>
+            <strong>写第二篇学习日志</strong>
           </div>
-          <span class="status-pill">Online</span>
+          <span class="status-pill">进行中</span>
         </div>
         <div class="focus-card">
-          <span>下一步建议</span>
-          <strong>先读第一篇日志，再看 vibe coding 路线</strong>
-          <p>首页只做入口，具体内容拆到独立页面，读起来更轻。</p>
+          <span>下一步任务</span>
+          <strong>复盘这次多页面改版</strong>
+          <p>记录我是怎么发现问题、拆页面、验证并发布的。</p>
         </div>
       </aside>
     </section>
 
-    <section class="section" aria-labelledby="nav-title">
+    <section class="section" aria-labelledby="dashboard-title">
       <div class="section-heading wide">
-        <p class="section-label">Start Here</p>
-        <h2 id="nav-title">你可以从这里开始</h2>
+        <p class="section-label">Today</p>
+        <h2 id="dashboard-title">今天从这里继续</h2>
+      </div>
+      <div class="dashboard-grid">
+        <a class="dashboard-card" href="logs.html">
+          <span>最近更新</span>
+          <strong>把博客拆成多页面</strong>
+          <p>网站从单页介绍升级成更清晰的多页面结构。</p>
+        </a>
+        <a class="dashboard-card" href="projects.html">
+          <span>当前项目</span>
+          <strong>fcy-blog</strong>
+          <p>已上线，正在从展示页升级成学习操作台。</p>
+        </a>
+        <a class="dashboard-card" href="roadmap.html">
+          <span>路线状态</span>
+          <strong>发布项目：已完成</strong>
+          <p>下一步重点是复盘、迭代和持续写日志。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quick-title">
+      <div class="section-heading wide">
+        <p class="section-label">Quick Links</p>
+        <h2 id="quick-title">网站入口</h2>
       </div>
       <div class="page-grid">
-        <a class="page-card" href="about.html">
+        <a class="page-card" href="logs.html">
           <span>01</span>
-          <strong>关于我</strong>
-          <p>了解费辰阳是谁，以及为什么要练习 vibe coding。</p>
+          <strong>学习日志</strong>
+          <p>按时间记录每次 vibe coding 练习。</p>
         </a>
-        <a class="page-card" href="posts/first-blog.html">
+        <a class="page-card" href="projects.html">
           <span>02</span>
-          <strong>第一篇日志</strong>
-          <p>记录第一个博客从 0 开始，到发布上线的过程。</p>
+          <strong>项目列表</strong>
+          <p>沉淀做过的项目、状态和收获。</p>
         </a>
         <a class="page-card" href="roadmap.html">
           <span>03</span>
           <strong>成长路线</strong>
-          <p>把 vibe coding 拆成表达、判断、发布和迭代。</p>
+          <p>把目标拆成可执行 checklist。</p>
         </a>
         <a class="page-card" href="status.html">
           <span>04</span>
-          <strong>项目进度</strong>
-          <p>查看本地博客、GitHub 仓库和 GitHub Pages 状态。</p>
+          <strong>发布进度</strong>
+          <p>查看 GitHub 和 GitHub Pages 状态。</p>
         </a>
       </div>
     </section>
